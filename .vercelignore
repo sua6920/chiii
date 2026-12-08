@@ -1,0 +1,5 @@
+model/
+llm/
+supabase/
+README.md
+.env.example
